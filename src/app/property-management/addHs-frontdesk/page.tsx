@@ -1,0 +1,149 @@
+"use client";
+import "bootstrap/dist/css/bootstrap.min.css";
+import DashboardLayout from "../../component/DashboardLayout";
+import { useRouter } from "next/navigation";
+import Back from "@/app/component/Back";
+import { Col, Row, Button } from "react-bootstrap";
+import InputField from "@/app/component/InputField";
+import Selects from "@/app/component/Selects";
+import React, { useState } from "react";
+import { toast } from "react-toastify";
+
+export default function AddHsEmployees() {
+  const router = useRouter();
+  const [fullName, setFullName] = useState("");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [jobTitle, setJobTitle] = useState("");
+  const [department, setDepartment] = useState("");
+  const [dateOfJoining, setDateOfJoining] = useState("");
+  const [role, setRole] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
+
+  const onSubmit = () => {
+    if (
+      !fullName ||
+      !email ||
+      !phone ||
+      !jobTitle ||
+      !department ||
+      !dateOfJoining ||
+      !role
+    ) {
+      toast.error("Please fill in all required fields.");
+      return;
+    }
+
+    const employeeData = {
+      fullName,
+      email,
+      phone,
+      jobTitle,
+      department,
+      dateOfJoining,
+      role,
+    };
+
+    // Save data in localStorage
+    localStorage.setItem("employeeData", JSON.stringify(employeeData));
+
+    // Redirect to preview page
+    router.push("/property-management/previewDetails");
+  };
+
+  return (
+    <DashboardLayout>
+      <div className="bg">
+        <Back title={"Back to Front Desk"} />
+        <h2 className="heading my-3">Add Employee Details</h2>
+        <Row>
+          <Col xs={12} md={6} lg={6}>
+            <InputField
+              label="Employee Name"
+              type="text"
+              placeholder="Mike Smith"
+              value={fullName}
+              onChange={(e) => setFullName(e.target.value)}
+              required
+            />
+            <InputField
+              label="Employee Email"
+              type="email"
+              placeholder="mikesmith@gmail.com"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              required
+            />
+            <Selects
+              label="Job Title"
+              placeholder="Select Job Title"
+              value={jobTitle}
+              handleChange={(e) => setJobTitle(e.target.value)}
+              options={[
+                { value: "Staff", label: "Staff" },
+                { value: "Manager", label: "Manager" },
+              ]}
+            />
+            <InputField
+              label="Date of Joining"
+              type="date"
+              value={dateOfJoining}
+              onChange={(e) => setDateOfJoining(e.target.value)}
+              required
+            />
+          </Col>
+          <Col xs={12} md={6} lg={6}>
+            <InputField
+              label="Phone Number"
+              type="number"
+              placeholder="+1 000 000 0000"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              required
+            />
+            <Selects
+              label="Department"
+              placeholder="Select Department"
+              value={department}
+              handleChange={(e) => setDepartment(e.target.value)}
+              options={[
+                {
+                  value: "Housekeeping",
+                  label: "Housekeeping",
+                  disabled: true,
+                },
+                { value: "Engineering", label: "Engineering", disabled: true },
+                { value: "Front Desk", label: "Front Desk" },
+              ]}
+              disabled
+            />
+
+            <Selects
+              label="Role"
+              placeholder="Select Role"
+              value={role}
+              handleChange={(e) => setRole(e.target.value)}
+              options={[
+                {
+                  value: "Housekeeping",
+                  label: "Housekeeping",
+                  disabled: true,
+                },
+                { value: "Engineering", label: "Engineering", disabled: true },
+                { value: "Front Desk", label: "Front Desk" },
+              ]}
+              disabled
+            />
+          </Col>
+        </Row>
+      </div>
+      <Button
+        className="cta taskbtn mt-3"
+        onClick={onSubmit}
+        disabled={isLoading}
+      >
+        {isLoading ? "Submitting..." : "Next"}
+      </Button>
+    </DashboardLayout>
+  );
+}

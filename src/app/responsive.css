@@ -1,0 +1,810 @@
+@media only screen and (max-width: 1920) {
+}
+@media only screen and (max-width: 1600px) {
+  .aside {
+    width: 230px;
+  }
+  .contentBody {
+    width: calc(100% - 230px);
+    padding: 15px;
+  }
+  .header__content {
+    width: calc(100% - 230px);
+    padding: 20px 10px;
+  }
+  .leftCol img {
+    height: 450px;
+    width: 400px;
+  }
+}
+@media only screen and (max-width: 1440px) {
+  .header__content {
+    height: 90px;
+  }
+  .leftCol img {
+    height: 400px;
+    width: 350px;
+  }
+  .otp-input {
+    width: 60px;
+    height: 60px;
+  }
+  .heading2 {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 1366px) {
+  .aside {
+    width: 200px;
+  }
+  .header__content {
+    width: calc(100% - 200px);
+  }
+  .loginHeading {
+    font-size: 30px;
+  }
+  .contentBody {
+    width: calc(100% - 200px);
+  }
+}
+@media only screen and (max-width: 1280px) {
+  .otp-input {
+    width: 55px;
+    height: 55px;
+  }
+  .otp-input-container {
+    justify-content: flex-start;
+  }
+  .heading2 {
+    font-size: 22px;
+  }
+}
+@media only screen and (max-width: 1200px) {
+  .aside {
+    width: 200px;
+  }
+  .header__content {
+    width: calc(100% - 200px);
+  }
+  .nav__links {
+    padding: 0;
+  }
+  .nav__links li img {
+    width: 20px;
+  }
+  .asideText {
+    font-size: 16px;
+  }
+  .contentBody {
+    width: calc(100% - 200px);
+  }
+  .loginHeading {
+    font-size: 26px;
+  }
+  .chat-head-person img {
+    width: 45px;
+    height: 45px;
+  }
+  .chat-head .title2 .desc {
+    font-size: 14px;
+  }
+  .chat-head .title2 {
+    font-size: 18px;
+  }
+}
+@media only screen and (max-width: 1140px) {
+  .aside.active {
+    z-index: 111;
+    left: 0;
+    width: 230px;
+  }
+  .nav__links li .active {
+    padding-left: 5px;
+  }
+  .menuSect {
+    display: flex;
+  }
+  .header__content {
+    width: calc(100% - 85px);
+    height: 75px;
+  }
+  .searchField {
+    width: 350px;
+    height: 40px;
+  }
+  .header_right button {
+    width: 40px;
+    height: 40px;
+  }
+  .aside {
+    width: 85px;
+    padding: 5px !important;
+  }
+  .contentBody {
+    width: calc(100% - 85px);
+    padding: 15px;
+  }
+  .aside .all_navLinks li a .icons {
+    display: block;
+  }
+  .aside .all_navLinks li a span {
+    display: none;
+  }
+  .aside.active .all_navLinks li a span {
+    display: block !important;
+  }
+  .aside .all_navLinks li a {
+    padding-left: 15px;
+  }
+  .aside.active .menuclose {
+    display: block;
+  }
+  .asideText {
+    display: none;
+  }
+  .aside.active .menuclose {
+    display: block;
+  }
+  .aside.active .asideText {
+    display: block;
+  }
+  /* .nav__links li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  } */
+  .aside.active .nav__links li {
+    justify-content: flex-start;
+  }
+  .asideLogo img {
+    width: 75px;
+    height: 75px;
+  }
+  .asideLogo {
+    justify-content: center;
+    margin: 0 !important;
+  }
+  .aside.active .asideLogo img {
+    width: 100px;
+    height: 100px;
+  }
+  .nav__links li a {
+    /* justify-content: center; */
+    padding-left: 10px;
+  }
+  .nav-main {
+    justify-content: center;
+    gap: 8px;
+  }
+  .dropdown-icon {
+    margin-left: 4px;
+    width: 10px;
+  }
+  .aside.active .nav-main {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  .aside.active .nav__links li a {
+    padding-left: 0px;
+  }
+  .rightCol form {
+    width: calc(100% - 100px);
+  }
+  .today-text {
+    right: 50px;
+  }
+  .eqCard .title2 {
+    font-size: 16px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .leftCol img {
+    height: 300px;
+    width: 275px;
+  }
+  .cta {
+    font-size: 16px !important;
+  }
+  .today-text {
+    right: 25px;
+    font-size: 16px;
+  }
+  .fc-col-header-cell-cushion {
+    font-size: 16px;
+  }
+  .schedule_right .title {
+    font-size: 18px;
+  }
+  .filterOptions button {
+    height: 35px;
+    padding: 10px 12px;
+  }
+  /* .tabsCol {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  } */
+  .issueImages img {
+    width: 150px;
+    height: 135px;
+  }
+  .settingWrapper .nav-link {
+    padding: 10px 0 !important;
+  }
+  .form-switch .form-check-input {
+    width: 25px;
+    height: 12px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .menuSect {
+    height: 35px;
+    width: 35px;
+    font-size: 16px;
+  }
+  .notifyNumber {
+    height: 35px;
+    width: 35px;
+    font-size: 18px;
+  }
+  .userProfile img {
+    width: 35px;
+    height: 35px;
+  }
+  .tab-btn {
+    padding: 10px;
+  }
+  .messages .d_flexBetween {
+    flex-direction: column;
+    padding: 18px 0;
+  }
+  .messages .desc {
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .messages .d_flexBetween .para {
+    width: fit-content;
+  }
+  .messages {
+    height: fit-content;
+  }
+  .subLinks2 {
+    margin-left: 0px;
+  }
+  .settingWrapper {
+    padding: 10px;
+  }
+  .group_box .d_flex {
+    flex-direction: column;
+  }
+  .group_box {
+    padding: 12px;
+  }
+}
+@media only screen and (max-width: 910px) {
+  .rightCol form {
+    width: calc(100% - 30px);
+  }
+  .otp-input {
+    width: 45px;
+    height: 45px;
+  }
+  .chat-img img {
+    width: 40px;
+    height: 40px;
+  }
+  .chatWrapper .chat_box {
+    padding: 10px 8px;
+  }
+  .chat {
+    gap: 5px;
+  }
+  .chat .para {
+    font-size: 14px;
+  }
+  .members {
+    text-align: center;
+  }
+  .groupImg {
+    width: 40px;
+    height: 40px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .aside {
+    width: 100px;
+    left: -150px;
+    z-index: 1;
+  }
+  .header__content {
+    width: 100%;
+  }
+  .contentBody {
+    width: 100%;
+    padding: 10px;
+  }
+  .userProfile {
+    gap: 10px;
+  }
+  .name {
+    font-size: 14px;
+  }
+  .getStarted img {
+    height: 150px;
+    width: 150px;
+  }
+  .getStarted .loginHeading {
+    font-size: 20px;
+  }
+  .getStarted .authTitle {
+    font-size: 16px;
+  }
+  .loginSection {
+    flex-direction: column-reverse;
+  }
+  .leftCol {
+    width: 100%;
+    height: 165px;
+  }
+  .leftCol img {
+    height: 150px;
+    width: 140px;
+  }
+  .rightCol {
+    align-items: start;
+    padding-top: 25px;
+    width: 100%;
+  }
+  .rightCol form {
+    width: calc(100% - 100px);
+  }
+  .loginHeading {
+    font-size: 22px;
+  }
+  .today-text {
+    /* right: 15px; */
+    font-size: 10px;
+  }
+  .schedule_right .title {
+    font-size: 16px;
+  }
+  .calender_box {
+    flex-direction: column;
+  }
+  .schedule_right {
+    width: 100%;
+  }
+  .schedule_right .taskDetails {
+    height: unset;
+  }
+  .fc-col-header {
+    width: 100% !important;
+  }
+  .tabsCol {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .fc-daygrid-body {
+    width: 100% !important;
+  }
+  .groupChat {
+    margin-top: 10px;
+  }
+  table.fc-scrollgrid-sync-table {
+    width: 100% !important;
+  }
+  .schedule_left {
+    width: 100% !important;
+  }
+  .cta {
+    height: 45px !important;
+  }
+  .calendar-title {
+    font-size: 18px;
+  }
+  .input-field input {
+    height: 45px;
+    font-size: 14px;
+  }
+  .input-field select {
+    height: 45px;
+    font-size: 14px;
+  }
+  .scanImg {
+    width: 110px;
+    height: 105px;
+  }
+  .message_box {
+    margin-top: 12px;
+  }
+  .chat-footer-sect {
+    height: 50px;
+  }
+  .calendar-modal {
+    flex-direction: column;
+  }
+  .calendar-modal:before {
+    position: unset !important;
+  }
+  .left-panel {
+    width: 100%;
+    gap: 5px !important;
+  }
+  .date {
+    font-size: 30px;
+  }
+  .day {
+    font-size: 16px;
+  }
+  .month {
+    font-size: 16px;
+  }
+  .react-calendar {
+    width: 100% !important;
+  }
+  .right-panel {
+    width: 100% !important;
+    padding: 0px;
+  }
+  .input-field label {
+    font-size: 14px;
+  }
+  .calendar-modal-main {
+    min-width: 100%;
+    margin: 0 auto;
+  }
+  .right-panel h3 {
+    font-family: Satoshi-Bold;
+    font-size: 18px;
+  }
+  .generateQr {
+    max-width: 100%;
+}
+}
+@media only screen and (max-width: 575px) {
+  .cta {
+    height: 45px !important;
+    font-size: 16px !important;
+  }
+  .getStarted .cta {
+    width: 175px !important;
+  }
+  .loginHeading {
+    font-size: 20px;
+  }
+  .input-field input {
+    height: 45px;
+  }
+  .input-field select {
+    height: 45px;
+  }
+  .para {
+    font-size: 14px;
+  }
+  .usersHead {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-btn {
+    font-size: 12px;
+  }
+  .calendar-title {
+    font-size: 16px;
+  }
+  .disBtn {
+    padding: 10px;
+    height: 35px !important;
+    gap: 4px;
+  }
+  .fc-col-header-cell-cushion {
+    font-size: 14px;
+    font-family: satoshi-regular;
+  }
+  .day-cell {
+    font-size: 14px;
+  }
+  .userCount {
+    height: 55px;
+    width: 55px;
+  }
+  .userCount img {
+    /* max-width: 28px; */
+    height: auto;
+  }
+  .btn-link {
+    font-size: 14px !important;
+  }
+
+  .cta {
+    height: 40px !important;
+  }
+  .headingSec {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 8px 0;
+    gap: 10px;
+  }
+  .messageIcon {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+  .heading {
+    font-size: 18px;
+  }
+  .input-field input {
+    height: 45px;
+    font-size: 14px;
+  }
+  .input-field select {
+    height: 45px;
+    font-size: 14px;
+  }
+  .scanImg {
+    width: 95px;
+    height: 90px;
+  }
+  .bg {
+    padding: 10px;
+  }
+  .filterOptions button {
+    padding: 5px 8px;
+    font-size: 14px;
+  }
+  .headingSec .heading {
+    margin-bottom: 0 !important;
+  }
+  .equipmentList .heading {
+    font-size: 16px;
+  }
+  .heading2 {
+    font-size: 20px;
+  }
+  .filterOptions {
+    justify-content: flex-start;
+  }
+  .PreviewBox {
+    width: 100%;
+  }
+  .profile-img-main {
+    width: 120px;
+    height: 120px;
+  }
+  .imageUpload {
+    width: 35px;
+    height: 35px;
+  }
+  .issueImages img {
+    width: 130px;
+    height: 115px;
+  }
+  .chat-footer-sect {
+    height: 45px;
+  }
+  .chat-footer-sect input {
+    font-size: 14px;
+  }
+  .send-icons img {
+    max-width: 16px;
+  }
+  .send-icons {
+    width: 32px;
+    height: 32px;
+  }
+  .d_flexBetween .cta {
+    font-size: 14px !important;
+  }
+  .members img {
+    width: 35px;
+    height: 35px;
+  }
+  .searchField input {
+    font-size: 14px;
+  }
+  .searchField {
+    width: 100%;
+    height: 35px;
+    margin-bottom: 10px;
+  }
+  .MuiPaper-root td {
+    font-size: 14px !important;
+  }
+  .MuiPaper-root th {
+    font-size: 14px;
+  }
+  .bg-custom-brown {
+    font-size: 14px !important;
+  }
+  .listAcc li {
+    font-size: 14px;
+  }
+  .equipmentList td {
+    height: 60px;
+  }
+}
+@media only screen and (max-width: 425px) {
+  .menuSect {
+    height: 35px;
+    width: 35px;
+  }
+  .header_right button {
+    width: 35px;
+    height: 35px;
+  }
+  .header__content {
+    height: 65px;
+  }
+  .getStarted .loginHeading {
+    font-size: 18px;
+  }
+  .getStarted .authTitle {
+    font-size: 14px;
+  }
+  .getStarted .loginHeading {
+    font-size: 16px;
+  }
+  .getStarted img {
+    height: 120px;
+    width: 120px;
+  }
+  .input-field input {
+    font-size: 14px;
+  }
+  .rightCol form {
+    width: calc(100% - 40px);
+  }
+
+  .forgotLink a {
+    font-size: 14px;
+  }
+  .links {
+    font-size: 14px;
+  }
+  .forgotLink label {
+    font-size: 14px;
+  }
+  .cta {
+    height: 40px !important;
+  }
+  .authTitle {
+    color: #818181;
+    font-size: 14px;
+  }
+  .colorText {
+    font-size: 14px;
+  }
+  .loginHeading {
+    font-size: 18px;
+  }
+  .loginProfile img {
+    width: 70px;
+    height: 70px;
+  }
+  .desc {
+    font-size: 14px;
+  }
+  .cta {
+    font-size: 14px !important;
+    padding: 10px;
+    gap: 5px;
+    height: 35px !important;
+  }
+  .employee {
+    gap: 10px;
+    padding: 12px;
+  }
+  .input-field label {
+    font-size: 14px;
+  }
+  .input-field input {
+    height: 40px;
+  }
+  .input-field select {
+    height: 40px;
+  }
+  .searchField {
+    width: 100%;
+  }
+  .tab-btn {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  .eqCard .text {
+    font-size: 12px;
+  }
+  .eqCard .status {
+    font-size: 12px;
+  }
+  .equipmentList .heading {
+    font-size: 14px;
+  }
+  .heading2 {
+    font-size: 16px;
+  }
+  .editId button {
+    font-size: 12px !important;
+  }
+  .eqCard .title2 {
+    font-size: 14px;
+  }
+  .desc_box {
+    height: 100px;
+    font-size: 14px;
+  }
+  .links {
+    font-size: 14px;
+  }
+  .title2 {
+    font-size: 16px;
+  }
+  .profile-img-main {
+    width: 100px;
+    height: 100px;
+  }
+  .editId button {
+    height: 30px !important;
+  }
+  input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+  }
+  .issueImages img {
+    width: 115px;
+    height: 100px;
+  }
+  .chatWrapper .title2 {
+    font-size: 14px;
+  }
+  .MuiPaper-root td {
+    font-size: 12px !important;
+  }
+  .MuiPaper-root th {
+    font-size: 12px;
+  }
+  .equipmentList .d_flexBetween .cta {
+    height: 35px !important;
+  }
+  .d_flexBetween .cta {
+    border-radius: 6px !important;
+    font-size: 12px !important;
+  }
+  .filterOptions button {
+    height: 30px;
+    font-size: 12px;
+  }
+  .bg-custom-brown {
+    font-size: 12px !important;
+  }
+
+  .cta img {
+    width: 15px;
+    height: 15px;
+  }
+  .listAcc .MuiPaper-root {
+    padding: 0px;
+  }
+  .listAcc .title2 {
+    font-size: 14px;
+  }
+  .listAcc li {
+    font-size: 12px;
+  }
+  .calendar-container .cta,
+  .calendar-container .disBtn {
+    position: absolute;
+    right: 15px;
+    top: 0;
+    width: fit-content !important;
+    height: 32px !important;
+    font-size: 12px !important;
+    padding: 4px;
+    gap: 2px;
+  }
+  .calendar-container .cta img {
+    width: 10px;
+    height: 10px;
+  }
+}
+@media only screen and (max-width: 320px) {
+}
